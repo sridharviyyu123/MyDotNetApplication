@@ -1,0 +1,160 @@
+﻿Installing assembly 'D:\SmsService1962\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\SmsService1962\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\SmsService1962\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing service SMSServiceVehicle...
+Service SMSServiceVehicle has been successfully installed.
+Creating EventLog source SMSServiceVehicle in log Application...
+Committing assembly 'D:\SmsService1962\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\SmsService1962\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\SmsService1962\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing assembly 'E:\Window Services\SmsService1962\SmsService1962\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = E:\Window Services\SmsService1962\SmsService1962\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = E:\Window Services\SmsService1962\SmsService1962\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing service SMSServiceVehicle...
+Service SMSServiceVehicle has been successfully installed.
+Creating EventLog source SMSServiceVehicle in log Application...
+Committing assembly 'E:\Window Services\SmsService1962\SmsService1962\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = E:\Window Services\SmsService1962\SmsService1962\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = E:\Window Services\SmsService1962\SmsService1962\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing assembly 'D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing service SMSServiceVehicle...
+Service SMSServiceVehicle has been successfully installed.
+Creating EventLog source SMSServiceVehicle in log Application...
+Committing assembly 'D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing assembly 'D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing service SMSServiceVehicle...
+Service SMSServiceVehicle has been successfully installed.
+Creating EventLog source SMSServiceVehicle in log Application...
+Committing assembly 'D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing assembly 'D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing service SMSServiceVehicle...
+Creating EventLog source SMSServiceVehicle in log Application...
+Rolling back assembly 'D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Restoring event log to previous state for source SMSServiceVehicle.
+Uninstalling assembly 'D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Removing EventLog source SMSServiceVehicle.
+Warning: The source SMSServiceVehicle is not registered on the local machine.
+Service SMSServiceVehicle is being removed from the system...
+Service SMSServiceVehicle was successfully removed from the system.
+Installing assembly 'D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing service SMSServiceVehicle...
+Service SMSServiceVehicle has been successfully installed.
+Creating EventLog source SMSServiceVehicle in log Application...
+Committing assembly 'D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing assembly 'D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing service SMSServiceVehicle...
+Service SMSServiceVehicle has been successfully installed.
+Creating EventLog source SMSServiceVehicle in log Application...
+Committing assembly 'D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing assembly 'E:\sms\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = E:\sms\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = E:\sms\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing service SMSServiceVehicle...
+Service SMSServiceVehicle has been successfully installed.
+Creating EventLog source SMSServiceVehicle in log Application...
+Committing assembly 'E:\sms\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = E:\sms\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = E:\sms\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Uninstalling assembly 'E:\sms\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = E:\sms\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = E:\sms\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Removing EventLog source SMSServiceVehicle.
+Service SMSServiceVehicle is being removed from the system...
+Service SMSServiceVehicle was successfully removed from the system.
+Installing assembly 'D:\Services\smartping\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\smartping\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\smartping\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing service SMSServiceVehicle...
+Service SMSServiceVehicle has been successfully installed.
+Creating EventLog source SMSServiceVehicle in log Application...
+Committing assembly 'D:\Services\smartping\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\smartping\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\smartping\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing assembly 'D:\Services\smartping\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\smartping\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\smartping\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing service SMSServiceVehicle...
+Service SMSServiceVehicle has been successfully installed.
+Creating EventLog source SMSServiceVehicle in log Application...
+Committing assembly 'D:\Services\smartping\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\smartping\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\smartping\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing assembly 'D:\Services\smartping\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\smartping\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\smartping\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
+Installing service SMSServiceVehicle...
+Service SMSServiceVehicle has been successfully installed.
+Creating EventLog source SMSServiceVehicle in log Application...
+Committing assembly 'D:\Services\smartping\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\Services\smartping\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.exe
+   logfile = D:\Services\smartping\SMS1962\SMS1962\SMS1962\bin\Debug\SMS1962.InstallLog
